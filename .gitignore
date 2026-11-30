@@ -1,6 +1,16 @@
+# macOS
 .DS_Store
+
+# Swift package manager
 /.build
 /Packages
+Examples/*/.build
+Packages/*/.build
+
+# Visual Studio Code
+.vscode/
+
+# Xcode
 xcuserdata/
 DerivedData/
 .swiftpm/configuration/registries.json
