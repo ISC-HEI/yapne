@@ -2,7 +2,7 @@
 import PackageDescription
 
 let package = Package(
-  name: "Petri",
+  name: "yapne",
   products: [
     .library(name: "Petri", targets: ["Petri"]),
   ],
