@@ -17,7 +17,7 @@ let package = Package(
     .executableTarget(
       name: "philosophers",
       dependencies: [
-        .product(name: "Petri", package: "Petri"),
+        .product(name: "Petri", package: "yapne"),
         .product(name: "ArgumentParser", package: "swift-argument-parser"),
       ]),
   ])
